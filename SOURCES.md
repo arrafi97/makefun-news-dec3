@@ -2,16 +2,18 @@
 
 Every story in `entry.png` happened or was first reported on Thursday
 3 December 2026 (any time zone), except where the image itself dates it
-otherwise. Numbers are the final figures available at build time
-(Fri 4 Dec 2026, ~02:00 UTC); the refresh job before submission re-verifies
-them against the latest wires. Buffett (d. 1 Dec) and the Mauritania boat
-(capsized 1 Dec) are deliberately NOT presented as 3 December news — see
-DATE CHECK on the image.
+otherwise. Numbers are the final figures available at the 23:00 WIB refresh
+(Fri 4 Dec 2026, ~16:00 UTC). The BTC 3 Dec UTC close was corrected at the
+refresh: the early Finnhub snapshot ($51,956.01) was superseded by Finnhub's
+revised daily candle ($52,853.16, low $50,855, −10.3% on the day), corroborated
+by other daily-close tables ($52,753–$53,102 across exchanges). Buffett
+(d. 1 Dec) and the Mauritania boat (capsized 1 Dec) are deliberately NOT
+presented as 3 December news — see DATE CHECK on the image.
 
 ## Hero — Bitcoin crash (story 1)
 - CoinDesk, 3 Dec 2026: https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000
 - CoinDesk live updates, 3 Dec 2026: https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto
-- Finnhub live BTC (daily candle: open $58,934.83, high $59,639.82, low $50,989.80, close $51,956.01): https://finnhub.io/?q=%22BTC%22
+- Finnhub live BTC (revised daily candle: open $58,934.83, high $59,639.82, low $50,855, close $52,853.16, −10.3% on the day): https://finnhub.io/?q=%22BTC%22
 - BACOOR, 3 Dec 2026 (24h liquidations $2.64bn): https://news.bacoor.io/market/2026-12-03/
 - Glassnode via CryptoSlate (BTC below realised price ~$52,860, first time since Mar 2023): https://cryptoslate.com/bitcoin-just-hit-a-price-level-where-previous-bear-markets-lasted-for-months/
 
@@ -32,8 +34,8 @@ DATE CHECK on the image.
 ## ALSO list (25 more 3 December stories)
 - US market close (AP via Herald Review, 3 Dec): https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-thursday-22563296.php
 - Salesforce (Morningstar/MarketWatch, 2 Dec; Swingfolio, 3 Dec): https://www.morningstar.com/news/marketwatch/20261202423/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth ; https://swingfolio.com/daily/us/2026-12-03/afternoon
-- Gold / Brent (Reuters markets wrap, 3 Dec): https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/
-- Rupiah / IHSG (Finnhub live USD/IDR, 3 Dec; Rancak Media): https://finnhub.io/?q=%22USD%2FIDR%22 ; https://www.rancakmedia.com/finance/107439/ihsg-plummets-to-5429-and-rupiah-weakens-against-us-dollar/
+- Gold / Brent (COMEX gold settles $3,743.80, WSJ/Morningstar; Brent settles $92.94, Reuters, 3 Dec): https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/ ; https://www.morningstar.com/news/dow-jones/202612037667/comex-gold-settles-252-higher-at-374380-data-talk
+- Rupiah / IHSG (record low 18,437, Reuters/LSEG, 3 Dec; Finnhub live USD/IDR; Rancak Media): https://finnhub.io/?q=%22USD%2FIDR%22 ; https://www.rancakmedia.com/finance/107439/ihsg-plummets-to-5429-and-rupiah-weakens-against-us-dollar/ ; https://www.reuters.com/world/asia-pacific/indonesia-central-bank-remains-market-to-stabilise-rupiah-after-new-record-low-2026-12-04/
 - Yen / dollar index (Reuters markets wrap, 3 Dec): https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/
 - Epstein Files Transparency Act II (CNN, 2 Dec): https://www.cnn.com/2026/12/02/politics/senate-epstein-files-bill-trump
 - Chess World Championship Game 8 (Chess.com live coverage, 3 Dec; FIDE)
